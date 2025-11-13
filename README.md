@@ -4,18 +4,18 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Data Scientist & Software Developer
 -----------------------------------
 
-Graduate Computer Science student from UWE Bristol. Software engineer with data science experience.  
+Graduate AI Engineer student from UWE Bristol. Software engineer with Data Science experience.  
 Currently interested and working on integrating Model Context Protocol (MCP) and local LLMs.  
 Tech Stack I often use: • Blazor • C# • Python • PyTorch • Azure • Docker  
 Current Projects: Local LLM deployment with Ollama, MCP server development, sign language recognition with PyTorch  
 
 🎸 I sometimes play Guitar and produce music using Logic Pro  
-📸 I love shooting on film with cameras older than my dad  
+📸 I love shooting on film with cameras 
 📍 Bristol, UK  
 
 * 🌍  I'm based in Bristol, England, United Kingdom
 * 🖥️  See my portfolio at [xofvr](https://xofvr.github.io/personal-website)
-* ✉️  You can contact me at [farhan.shakeel1404@gmail.com](mailto:farhan.shakeel1404@gmail.com)
+* ✉️  You can contact me at [farhan.shakeel@icloud.com](mailto:farhan.shakeel@icloud.com)
 * 🧠  I'm learning about Model Context Protocol (MCP)
 
 ### Skills

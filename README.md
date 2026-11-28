@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 AI engineer in Bristol, UK
 -----------------------------------
 
-Founding Engineer at [Sofee AI](https://sofee.ai) and Head of Technology at [Consortia](https://consortia.com). I work on AI search, AI agents and the data and infrastructure underneath them, for recruitment.
+Founding Engineer at [Sofee AI](https://sofee.ai), part of [Consortia](https://consortia.com). I work on AI search, AI agents and the data and infrastructure underneath them, for recruitment.
 
 Before that, a machine learning placement at Malvern Panalytical and a First in Computer Science from UWE Bristol.
 

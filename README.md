@@ -1,22 +1,20 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Farhan Shakeel
 ======================================================================================================================================
 
-AI Engineer
+AI engineer in Bristol, UK
 -----------------------------------
 
-Graduate AI Engineer student from UWE Bristol. Software engineer with Data Science experience.  
-Currently interested and working on integrating Model Context Protocol (MCP) and local LLMs.  
-Tech Stack I often use: • Blazor • C# • Python • PyTorch • Azure • Docker  
-Current Projects: Local LLM deployment with Ollama, MCP server development, sign language recognition with PyTorch  
+Founding Engineer at [Sofee AI](https://sofee.ai) and Head of Technology at [Consortia](https://consortia.com). I work on AI search, AI agents and the data and infrastructure underneath them, for recruitment.
 
-🎸 I sometimes play Guitar and produce music using Logic Pro  
-📸 I love shooting on film with cameras 
-📍 Bristol, UK  
+Before that, a machine learning placement at Malvern Panalytical and a First in Computer Science from UWE Bristol.
 
-* 🌍  I'm based in Bristol, England, United Kingdom
-* 🖥️  See my portfolio at [xofvr](https://xofvr.github.io/personal-website)
-* ✉️  You can contact me at [farhan.shakeel@icloud.com](mailto:farhan.shakeel@icloud.com)
-* 🧠  I'm learning about Model Context Protocol (MCP)
+* 🖥️  Website: [farhans.co.uk](https://farhans.co.uk)
+* 💼  LinkedIn: [farhan-shakeel](https://www.linkedin.com/in/farhan-shakeel/)
+* ✉️  Email: [farhan.shakeel@icloud.com](mailto:farhan.shakeel@icloud.com)
+* 📍  Bristol, UK
+
+🎸 I sometimes play guitar and produce music in Logic Pro  
+📸 I shoot on film
 
 ### Skills
 
@@ -28,7 +26,7 @@ Current Projects: Local LLM deployment with Ollama, MCP server development, sign
 
 ### Socials
 
-<p align="left"> <a href="https://www.github.com/xofvr" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/xofarhan" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/m-shakeel014/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+<p align="left"> <a href="https://www.github.com/xofvr" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/xofarhan" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/farhan-shakeel/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
 ### Stats 
 

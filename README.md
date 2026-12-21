@@ -10,7 +10,7 @@ Before that, a machine learning placement at Malvern Panalytical and a First in 
 
 * 🖥️  Website: [farhans.co.uk](https://farhans.co.uk)
 * 💼  LinkedIn: [farhan-shakeel](https://www.linkedin.com/in/farhan-shakeel/)
-* ✉️  Email: [farhan.shakeel@icloud.com](mailto:farhan.shakeel@icloud.com)
+* ✉️  Email: [hello@farhans.co.uk](mailto:hello@farhans.co.uk)
 * 📍  Bristol, UK
 
 🎸 I sometimes play guitar and produce music in Logic Pro  
